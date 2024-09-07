@@ -1,4 +1,4 @@
-## Welcome to the Network Analyzer wiki!
+### Welcome to the Network Analyzer wiki!
 Here you'll find information regarding the Network Analyzer Application, its functionality and features.
 
 ### Brief Overview
