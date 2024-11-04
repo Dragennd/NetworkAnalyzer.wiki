@@ -37,4 +37,15 @@ The statuses displayed for each target are calculated as follows:
 ### Profile Manager (available v1.6.0+)
 ![Latency Monitor - Profile Manager - v1.6.0](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/profile-manager-v1.6.0.png)
 
-Allows for saving commonly used monitoring profiles which can be quickly loaded in for each of the monitoring modes. Click on the Manage button to be able to create, edit and remove monitoring profiles. Once created, the profiles can be loaded in for their respective modes by selecting them from the dropdown menu and clicking on Load.
+Allows for saving commonly used monitoring profiles which can be quickly loaded in for each of the monitoring modes. Click on the Manage button toggle the Profile Manager window and be able to create, edit and remove monitoring profiles. Once created, the profiles can be loaded in for their respective modes by selecting them from the dropdown menu and clicking on Load.
+
+***
+
+### Status Bar (available v1.6.0+)
+Provides a central point for monitoring the status of the current Latency Monitor session.
+
+Data displayed includes:
+* The session status
+* The session mode
+* The total pings sent in the session
+* The total duration of the session
