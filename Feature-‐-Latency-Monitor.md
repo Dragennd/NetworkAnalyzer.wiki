@@ -35,4 +35,5 @@ The statuses displayed for each target are calculated as follows:
 ***
 
 ### Profile Manager (available v1.6.0+)
-Allows for saving commonly used monitoring profiles which can be quickly loaded in for each of the monitoring modes.
+![Latency Monitor - Profile Manager - v1.6.0](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/profile-manager-v1.6.0.png)
+Allows for saving commonly used monitoring profiles which can be quickly loaded in for each of the monitoring modes. Click on the Manage button to be able to create, edit and remove monitoring profiles. Once created, the profiles can be loaded in for their respective modes by selecting them from the dropdown menu and clicking on Load.
