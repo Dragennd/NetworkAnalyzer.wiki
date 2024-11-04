@@ -1,5 +1,5 @@
 ### Welcome to the Network Analyzer wiki!
-Here you'll find information regarding the Network Analyzer Application, its functionality and features.
+Here you'll find information regarding the Network Analyzer application, its functionality and features.
 
 ### Brief Overview
 The Network Analyzer is a network monitoring and troubleshooting tool built in C# for use with the Windows Operating System. It downloads as a single EXE for quick launch on any computer, while maintaining portability.
