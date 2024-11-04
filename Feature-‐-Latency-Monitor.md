@@ -39,6 +39,8 @@ The statuses displayed for each target are calculated as follows:
 
 Allows for saving commonly used monitoring profiles which can be quickly loaded in for each of the monitoring modes. Click on the Manage button toggle the Profile Manager window and be able to create, edit and remove monitoring profiles. Once created, the profiles can be loaded in for their respective modes by selecting them from the dropdown menu and clicking on Load.
 
+Note: Profiles are only displayed for the mode specified during their creation. To alter the mode a profile is set for, open the Manage window, select the profile and click on Edit.
+
 ***
 
 ### Status Bar (available v1.6.0+)
