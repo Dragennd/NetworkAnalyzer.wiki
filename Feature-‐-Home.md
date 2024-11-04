@@ -8,7 +8,7 @@ The Home screen consists of the following:
 ***
 
 ### Network Status Monitor
-The Network Status Monitor checks the availability of IPv4, IPv6 and DNS on the current computer every five seconds and reflects the status either with a green checkmark, indicating a successful test, or a rex X, indicating the connection type failed the test.
+The Network Status Monitor checks the availability of IPv4, IPv6 and DNS on the current computer every five seconds and reflects the status either with a green checkmark, indicating a successful test, or a red X, indicating the connection type failed the test.
 
 ### Device Information
 The following information is displayed in the various cards on the right side of the Home screen:
