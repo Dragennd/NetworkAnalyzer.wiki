@@ -1,4 +1,4 @@
-![IP Scanner - v1.6.0](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/ip-scanner-v1.6.0.png)
+![IP Scanner](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/ip_scanner.png)
 
 The IP Scanner consists of two primary modes:
 * Auto
