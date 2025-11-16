@@ -1,53 +1,39 @@
-![Latency Monitor - Dark Theme](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/latency-monitor-v1.6.0.png)
+![Latency Monitor](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/latency_monitor.png)
 
-The Latency Monitor consists of two primary modes:
-* User Targets
-* Traceroute
 
-These modes can be swapped between by clicking on the Switch Modes button.
+## Basics
+* The Start Button begins the session, sending ICMP packets to the targets defined either in the QuickStart card or the Preset Manager.
+* The Stop Button tells the session to stop. Waits for the most recent ICMP packet to finish sending and writing its results to the database.
+* The Details Button displays the Details Pane which provides additional info about the selected target. See below for appearance.
+* The Clear Results Button resets the current info displayed in the Latency Monitor and displays the QuickStart Card again to allow for easily starting another session.
 
-***
+## Cards
+* QuickStart
+  * This card allows for inputting a single target to monitor.
+* Overview
+  * This card is displayed once a session is started and provides high level information such as the Report GUID and the duration of the session.
+* User Defined Targets (Live)
+  * This card displays the top-level information for the targets defined by the user and is updated in real time.
+* Traceroute Targets (Live)
+  * This card displays the traceroute pings, similar to a [MTR Test](https://en.wikipedia.org/wiki/MTR_(software)) allowing for full visibility into the current status of the session for each hop along the way.
+* Target History
+  * This card allows for reviewing of all packets sent during the session. Includes filtering options, column visibility controls and the ability to resize the card to allow for easier viewing of large quantities of data.
 
-### User Targets Mode
-The user can specify up to five targets to monitor via ICMP.
+## Preset Manager
+![Preset Manager](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/preset_manager.png)
 
-### Traceroute Mode
-The user can specify a target and a corresponding TTL (Time to Live). A Traceroute is then performed to obtain each hop along the way to the specified target. Once all hops have been identified, each hop is monitored via ICMP.
+## Details Pane
+![Details Pane](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/details_pane.png)
 
-***
+## Filters
+![Filters Pane](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/filters_pane.png)
 
-### Monitor Functionality
-Specified targets (whether the five user defined in User Targets mode or the hops identified in Traceroute mode) are monitored for the following properties:
-* Current Latency (also known as Round Trip Time)
-* The lowest reported Latency
-* The highest reported Latency
-* The average of all Latencies reported
-* The total amount of packets lost
-
-### Target Status
-The statuses displayed for each target are calculated as follows:
-* Up - 0% to 12% packets lost
-* Unstable - 13% to 50% packets lost
-* Down - 51% to 100% packets lost
-* No Response - (Traceroute Mode Only) Target was identified during the traceroute but didn't respond to further ICMP pings for monitoring
-* None - (Traceroute Mode Only) Target was not identified during the traceroute, but the hop for the target was not the final hop of the traceroute
-
-***
-
-### Profile Manager (available v1.6.0+)
-![Latency Monitor - Profile Manager - v1.6.0](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/profile-manager-v1.6.0.png)
-
-Allows for saving commonly used monitoring profiles which can be quickly loaded in for each of the monitoring modes. Click on the Manage button toggle the Profile Manager window and be able to create, edit and remove monitoring profiles. Once created, the profiles can be loaded in for their respective modes by selecting them from the dropdown menu and clicking on Load.
-
-Note: Profiles are only displayed for the mode specified during their creation. To alter the mode a profile is set for, open the Manage window, select the profile and click on Edit.
-
-***
-
-### Status Bar (available v1.6.0+)
-Provides a central point for monitoring the status of the current Latency Monitor session.
-
-Data displayed includes:
-* The session status
-* The session mode
-* The total pings sent in the session
-* The total duration of the session
+Allows for filtering by
+* Current Latency
+* Lowest Latency
+* Highest Latency
+* Average Latency
+* Lost Packet
+* Timestamp
+* User-Defined Target
+* Traceroute Target
