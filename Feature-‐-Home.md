@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/0e30279e-2dbc-409b-afad-a3ccfeb93364)
+![image](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/home_screen.png)
 
 The Home screen consists of the following:
 * Network Status Monitor
