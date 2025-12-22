@@ -21,9 +21,16 @@
 
 ## Preset Manager
 ![Preset Manager](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/preset_manager.png)
+> [!TIP]
+> Each Preset can hold many targets. Be sure to add all targets you want to monitor for a specific session to the same Preset.
+
+> [!IMPORTANT]
+> If a target is defined in the Quick Start field, Presets will be ignored. Clear the Quick Start field to utilize Presets.
 
 ## Details Pane
 ![Details Pane](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/details_pane.png)
+> [!IMPORTANT]
+> The information displayed in the Details Pane updates via the same events that update the data cards. If the session is no longer active, the Details Pane won't update when you change your selection in the data cards.
 
 ## Filters
 ![Filters Pane](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/filters_pane.png)
