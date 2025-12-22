@@ -6,9 +6,7 @@ The IP Scanner consists of two primary modes:
 
 These modes can be toggled by selecting them above the Subnets to Scan field.
 
-***
-
-### Auto Mode
+## Auto Mode
 The subnets which are scanned are determined by the active NICs on the device running the software which have IPv4 enabled.
 
 The following IP Address types are ignored for auto mode:
@@ -16,17 +14,18 @@ The following IP Address types are ignored for auto mode:
 * localhost (127.0.0.1)
 * Any IPv6
 
-### Manual Mode
-The subnets which are scanned are provided by the user. Only one set of addresses can be provided at a time in Manual Mode.
+## Manual Mode
+The subnets which are scanned are provided by the user.
 
 Allowed formats (with examples):
 * 172.30.1.1/24 [IP followed by CIDR notation]
 * 172.30.1.1 255.255.255.0 [IP followed by Subnet Mask]
 * 172.30.1.1 - 172.30.1.5 [IP range separated by a hyphen]
 
-***
+> [!IMPORTANT]
+> Manual Mode currently only supports one set of addresses provided at a time.
 
-### Scanning Process
+## Scanning Process
 In Auto Mode, once the host address is identified for a given NIC, the subnet mask is then checked to determine how many addresses to scan for on the connected subnet. This process will repeat until all NICs have been identified.
 
 In Manual Mode, since the IPs to scan are provided by the user, the host address is not checked and the addresses to scan are assumed based on user input.
