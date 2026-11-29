@@ -1,4 +1,4 @@
-![Settings](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/settings.png)
+![Settings](https://github.com/user-attachments/assets/7a24a2fb-146f-44f0-ba5f-911254bd3b65)
 
 ## Available Settings
 You can modify the following settings, each broken out into app-wide categories.
@@ -9,13 +9,12 @@ You can modify the following settings, each broken out into app-wide categories.
 * Check for Updates - a button to perform the action of checking for a new version
 * Launch Help Wiki - opens the user's default browser to this Wiki
 * Default Theme - allows the user to choose between Light and Dark themes
-* Default App Close Action - allows the user to choose how the app closes: full close or minimize to system tray
 
 ### Database
 * Database Size - displays the current size of the SQLite Database file
 * Reset All Databases - button which empties all of the tables in the database
-* Reset Latency Monitor Data - button which empties the tables utilized by the Latency Monitor feature
-* Reset IP Scanner Data - button which empties the tables utilized by the IP Scanner feature
+* Reset All Latency Monitor Data - button which empties the tables utilized by the Latency Monitor feature
+* Reset All IP Scanner Data - button which empties the tables utilized by the IP Scanner feature
 
 ### Latency Monitor
 * Max Hops - defines the max amount of hops a traceroute will go before stopping
@@ -23,6 +22,9 @@ You can modify the following settings, each broken out into app-wide categories.
 
 ### IP Scanner
 * Default Scan Mode - defines the scan mode used out of the box by the IP Scanner: Auto or Manual
+* Default Port Scan Type - defines the amount of ports to be scanned by default, available in three versions: Common, Full, Custom
 
 ### Reports
-* Max Allowable Latency - defines the upper end of the allowable latency range before declaring a packets to have an abnormal latency for purposes of Latency Monitor report generation
+* Max Jitter - defines the upper end of the allowable jitter range before declaring a packet to have an abnormal latency for purposes of Latency Monitor report generation
+  * Jitter is defined as "the variation in time delay (latency) between data packets arriving at their destination"
+* Default Report Generation Mode - defines the type of report to be generated initially: CSV or HTML
