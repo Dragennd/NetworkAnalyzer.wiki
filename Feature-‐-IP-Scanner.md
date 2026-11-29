@@ -1,10 +1,21 @@
-![IP Scanner](https://github.com/Dragennd/NetworkAnalyzer/blob/main/Images/ip_scanner.png)
+![IP Scanner](https://github.com/user-attachments/assets/d581fc04-838b-4777-ba98-df6271f48684)
 
 The IP Scanner consists of two primary modes:
 * Auto
 * Manual
 
-These modes can be toggled by selecting them above the Subnets to Scan field.
+## Options
+The modes listed above can be toggled by selecting them within the Options menu.
+
+The port scan type can be defined here, with the following available settings:
+* Common
+ * Scans the following ports: 21, 22, 23, 25, 69, 80, 115, 156, 443, 445, 547, 3389
+* Full
+ * Scans all ports from 1 to 65,535
+* Custom
+ * Define a custom list of ports to be scanned, separated with a comma
+
+![IP Scanner Options](https://github.com/user-attachments/assets/f8b196de-8cf9-49e1-aa94-8a1e8193ea8b)
 
 ## Auto Mode
 The subnets which are scanned are determined by the active NICs on the device running the software which have IPv4 enabled.
