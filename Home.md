@@ -10,3 +10,10 @@ The Network Analyzer is useful for monitoring for issues with packet loss and ab
 > This Wiki is here to provide a overview of the application's functionality as well as tips and tricks for using it. It likely won't go into great depth regarding the code behind the application, but may reference certain technologies in the process of providing said overview.
 >  
 > Please submit any bugs or feature requests using the [Issue](https://github.com/Dragennd/NetworkAnalyzer/issues) page.
+
+## First Run on Linux Systems
+[![PKEXEC Prompt](https://github.com/user-attachments/assets/32856c1b-bb12-4b12-944a-618e9648514d)]
+
+When you go to launch the executable for the Network Analyzer on Linux, the Network Analyzer checks to ensure it will be able to open sockets on the system for use with the Latency Monitor. If it finds that it lacks the required permissions, it will prompted for permission before allowing access to the Network Analyzer. The changes applied by this functionality are `sudo setcap cap_net_raw+ep`.
+
+The prompt uses pkexec, on systems that support it, and provides a textbox to copy the necessary command to run in the terminal using `sudo` on systems that don't have pkexec available.
