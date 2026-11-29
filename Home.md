@@ -11,8 +11,18 @@ The Network Analyzer is useful for monitoring for issues with packet loss and ab
 >  
 > Please submit any bugs or feature requests using the [Issue](https://github.com/Dragennd/NetworkAnalyzer/issues) page.
 
+## Notifications
+The Network Analyzer has a notifications system which informs the user when something noteworthy has occurred and to aide in letting the user know when actions have taken place. For example, generating a report will provide a notification of whether the report generation was successful.
+
+![Notifications Popup](https://github.com/user-attachments/assets/80a2e3ed-663f-42e5-8499-d4815b5ab2ff)
+
+When notifications have been generated, they can be reviewed and cleared by clicking on the "Notifications" button located at the top of the application and visible under all features.
+
+![Notifications Window](https://github.com/user-attachments/assets/3e5b53d0-3adc-4b13-9ce5-17d3c60ba2ee)
+
+
 ## First Run on Linux Systems
-[![PKEXEC Prompt](https://github.com/user-attachments/assets/32856c1b-bb12-4b12-944a-618e9648514d)]
+![PKEXEC Prompt](https://github.com/user-attachments/assets/32856c1b-bb12-4b12-944a-618e9648514d)
 
 When you go to launch the executable for the Network Analyzer on Linux, the Network Analyzer checks to ensure it will be able to open sockets on the system for use with the Latency Monitor. If it finds that it lacks the required permissions, it will prompted for permission before allowing access to the Network Analyzer. The changes applied by this functionality are `sudo setcap cap_net_raw+ep`.
 
