@@ -41,4 +41,17 @@ In Auto Mode, once the host address is identified for a given NIC, the subnet ma
 
 In Manual Mode, since the IPs to scan are provided by the user, the host address is not checked and the addresses to scan are assumed based on user input.
 
-Once the range of address has been set, regardless of mode, a list of IP addresses is generated. At this point, an ICMP ping packet is sent to each address to determine if they are active. If a response is received, an API request is made to https://api.maclookup.app/ to request the manufacturer of the device's NIC via MAC address, which is obtained via ARP (note that this functionality doesn't work outside of the subnet the scanning device is connected to). The hostname is requested next via DNS. Sockets are then opened to check for SSH, RDP and SMB port availability on the target device.
+Once the range of address has been set, regardless of mode, a list of IP addresses is generated. At this point, an ICMP ping packet is sent to each address to determine if they are active. If a response is received, an API request is made to https://api.maclookup.app/ to request the manufacturer of the device's NIC via MAC address, which is obtained via ARP (note that this functionality doesn't work outside of the subnet the scanning device is connected to). The hostname is requested next via DNS. Sockets are then opened to check for open ports on the device as specified by the port scan type in the Options menu.
+
+## Details Pane
+Once a scan has identified at least one target, clicking on the target will show a details pane on the right side of the window with additional info about the target.
+
+The following info is displayed:
+* IP Address of the target
+* DNS name of the target
+* MAC Address of the NIC owned by the target
+* Manufacturer of the NIC owned by the target
+* Latency for the ICMP packet sent to the target for the Alive check
+* Active Ports the IP Scanner was able to establish a TCP connection with
+* Available Actions based on the ports listed in the Active Ports section
+  * The Ping option will always be available for targets regardless of the open ports, due to ICMP not requiring an open port to respond
