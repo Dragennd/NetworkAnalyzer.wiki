@@ -44,6 +44,9 @@ In Manual Mode, since the IPs to scan are provided by the user, the host address
 Once the range of address has been set, regardless of mode, a list of IP addresses is generated. At this point, an ICMP ping packet is sent to each address to determine if they are active. If a response is received, an API request is made to https://api.maclookup.app/ to request the manufacturer of the device's NIC via MAC address, which is obtained via ARP (note that this functionality doesn't work outside of the subnet the scanning device is connected to). The hostname is requested next via DNS. Sockets are then opened to check for open ports on the device as specified by the port scan type in the Options menu.
 
 ## Details Pane
+![IP Scanner Details Pane](https://github.com/user-attachments/assets/8b3d21c0-adcc-45fe-a455-660622695ff8)
+
+
 Once a scan has identified at least one target, clicking on the target will show a details pane on the right side of the window with additional info about the target.
 
 The following info is displayed:
